@@ -72,5 +72,7 @@ void posponerTEvento(TEvento &evento, int dias) {
 
 // Retorna una copia del evento
 TEvento copiarTEvento(TEvento evento) {
-    return NULL;
+    TFecha copiafecha = copiarTFecha(evento->fecha);
+    return crearTEvento(evento->id,evento->descripcion,copiafecha);
+    
 }

@@ -132,5 +132,5 @@ int compararTFechas(TFecha fecha1, TFecha fecha2)
 
 // Retorna una copia de la fecha
 TFecha copiarTFecha(TFecha fecha) {
-    return NULL;
+    return crearTFecha(fecha->dia,fecha->mes,fecha->anio);
 }
